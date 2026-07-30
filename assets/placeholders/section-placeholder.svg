@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151515"/>
+      <stop offset="55%" stop-color="#1f1f21"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a1414" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#b5321f" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8a1414" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="157" x2="1200" y2="157"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="472" x2="1200" y2="472"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+  </g>
+  <rect x="490" y="255" width="220" height="1.5" fill="url(#line)"/>
+  <text x="600" y="330" font-family="Georgia, serif" font-size="46" letter-spacing="10" fill="#5a5a5c" text-anchor="middle">FGP</text>
+  <text x="600" y="360" font-family="Arial, sans-serif" font-size="13" letter-spacing="4" fill="#444446" text-anchor="middle">IMAGEM EM PREPARO</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e20"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4e9c8"/>
+      <stop offset="45%" stop-color="#c9a24a"/>
+      <stop offset="100%" stop-color="#7a5f24"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7a140f"/>
+      <stop offset="100%" stop-color="#a3231a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="99" fill="url(#bg)" stroke="#2a2a2c" stroke-width="1"/>
+
+  <path d="M84 38 l16 34 -16 34 -16 -34 z" fill="url(#ribbon)" opacity="0.92"/>
+  <path d="M116 38 l16 34 -16 34 -16 -34 z" fill="url(#ribbon)" opacity="0.75"/>
+
+  <g fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round">
+    <path d="M66 122 q-10 14 0 28 q6 8 16 10"/>
+    <path d="M134 122 q10 14 0 28 q-6 8 -16 10"/>
+    <path d="M70 128 q-5 8 2 16"/>
+    <path d="M130 128 q5 8 -2 16"/>
+  </g>
+
+  <circle cx="100" cy="124" r="32" fill="#141416" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M100 108 l4.4 9 10 1.4 -7.2 7 1.7 10 -8.9 -4.7 -8.9 4.7 1.7 -10 -7.2 -7 10 -1.4 z"
+        fill="url(#gold)"/>
+</svg>

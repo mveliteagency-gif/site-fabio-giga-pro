@@ -1,0 +1,11 @@
+status (2026-07-30):
+consultoria.mp4     -> OK (video)
+max-titanium.mp4    -> OK (video)
+academia.mp4        -> OK (video)
+youtube.mp4         -> OK (video)
+instagram.jpg       -> OK (foto)
+oficial-farma.jpg   -> OK (foto)
+calculadora.jpg     -> FALTA (card usa o placeholder ate chegar a imagem/video real)
+
+Para trocar qualquer arquivo depois, basta manter o mesmo nome.
+Se enviar calculadora.mp4 no lugar de calculadora.jpg, avise para eu trocar a tag <img> por <video> nesse card (mesmo padrao dos outros 4).

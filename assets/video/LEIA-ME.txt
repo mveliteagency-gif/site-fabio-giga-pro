@@ -1,0 +1,5 @@
+status: hero.mp4 ja adicionado (recebido em 2026-07-30).
+
+Para trocar o video da Hero no futuro, basta substituir o arquivo
+mantendo o mesmo nome: hero.mp4 (opcional: hero.webm).
+Nenhuma alteracao de codigo e necessaria.

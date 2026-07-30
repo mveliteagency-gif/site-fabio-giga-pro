@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="tg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e20"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8a8a8e"/>
+      <stop offset="100%" stop-color="#4a4a4c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="99" fill="url(#tg)" stroke="#2a2a2c" stroke-width="1"/>
+  <g fill="none" stroke="url(#metal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <path d="M78 70 h44 v30 a22 22 0 0 1 -44 0 z"/>
+    <path d="M78 76 h-14 a10 10 0 0 0 10 16 h4"/>
+    <path d="M122 76 h14 a10 10 0 0 1 -10 16 h-4"/>
+    <line x1="100" y1="122" x2="100" y2="138"/>
+    <line x1="86" y1="150" x2="114" y2="150"/>
+    <line x1="90" y1="138" x2="110" y2="138"/>
+  </g>
+  <text x="100" y="178" font-family="Arial, sans-serif" font-size="9" letter-spacing="2" fill="#4d4d4f" text-anchor="middle">FOTO EM PREPARO</text>
+</svg>

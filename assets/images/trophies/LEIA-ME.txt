@@ -1,0 +1,12 @@
+Coloque aqui as fotos reais e autenticas dos troféus/medalhas, com estes nomes exatos:
+
+paulista-2014.jpg               -> Campeao Paulista, Super Heavyweight (2014)
+mr-rio-superheavy-2017.jpg      -> Campeao Mr. Rio, Super Heavyweight (2017)
+mr-rio-overall-2017.jpg         -> Campeao Mr. Rio, Overall (2017)
+arnold-ohio-superheavy-2020.jpg -> Arnold Classic Ohio Amateur, Super Heavyweight (2020)
+arnold-ohio-overall-2020.jpg    -> Arnold Classic Ohio Amateur, Overall (2020)
+ifbb-pro-card-2020.jpg          -> Conquista do IFBB Pro Card (2020)
+
+Recomendado: fotos quadradas (1:1), minimo 400x400px, boa iluminacao, fundo neutro.
+Nenhuma alteracao de codigo sera necessaria: o layout ja referencia esses nomes de arquivo
+e usa um placeholder elegante ate que a foto real seja adicionada.

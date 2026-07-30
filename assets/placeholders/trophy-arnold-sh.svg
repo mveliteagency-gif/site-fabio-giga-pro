@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e20"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eef0f2"/>
+      <stop offset="45%" stop-color="#9a9ca0"/>
+      <stop offset="100%" stop-color="#55575a"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7a140f"/>
+      <stop offset="100%" stop-color="#a3231a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="99" fill="url(#bg)" stroke="#2a2a2c" stroke-width="1"/>
+
+  <path d="M84 40 l16 34 -16 34 -16 -34 z" fill="url(#ribbon)" opacity="0.92"/>
+  <path d="M116 40 l16 34 -16 34 -16 -34 z" fill="url(#ribbon)" opacity="0.75"/>
+
+  <circle cx="100" cy="122" r="34" fill="#141416" stroke="url(#metal)" stroke-width="4"/>
+  <circle cx="100" cy="122" r="25" fill="none" stroke="url(#metal)" stroke-width="1.5" opacity="0.6"/>
+  <path d="M100 106 l4.2 8.6 9.5 1.4 -6.9 6.7 1.6 9.5 -8.4 -4.5 -8.4 4.5 1.6 -9.5 -6.9 -6.7 9.5 -1.4 z"
+        fill="url(#metal)"/>
+</svg>
