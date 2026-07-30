@@ -167,11 +167,17 @@
     });
   }
 
-  /* Everything else: scroll-triggered reveals, varied by data-reveal-type */
+  /* Everything else: scroll-triggered reveals, varied by data-reveal-type.
+     slide-left/right push elements sideways *the instant the page loads*,
+     even for items still below the fold — on narrow viewports that extra
+     width makes the whole page horizontally pannable (and can drag a
+     fixed element, like the WhatsApp button, along with it). Keep the
+     slide distance small enough to always fit inside the viewport gutter. */
+  const slideDistance = Math.min(70, Math.max(16, window.innerWidth * 0.06));
   const REVEAL_FROM = {
     "fade-up": { y: 50, opacity: 0 },
-    "slide-left": { x: -70, opacity: 0 },
-    "slide-right": { x: 70, opacity: 0 },
+    "slide-left": { x: -slideDistance, opacity: 0 },
+    "slide-right": { x: slideDistance, opacity: 0 },
     "scale-up": { scale: 0.9, opacity: 0 },
   };
 
